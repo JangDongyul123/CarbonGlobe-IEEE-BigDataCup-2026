@@ -2,9 +2,11 @@
 
 **Author:** Dongyul Jang (Independent Researcher)
 
+**Paper:** A CatBoost–Swish Ensemble for Long-Horizon Forest Emulation
+
 ## Availability
 
-Research materials are planned for public release, subject to approval by the competition organizers.
+The reproduction code, trained model checkpoints, preprocessing assets, and supplementary research materials will be made publicly available following the official announcement of the competition results.
 
 ## Disclaimer
 
