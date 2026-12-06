@@ -4,6 +4,8 @@
 
 **Paper:** A CatBoost–Swish Ensemble for Long-Horizon Forest Emulation
 
+**Competition:** [CarbonGlobe AI Emulation Challenge — IEEE Big Data Cup 2026](https://www.kaggle.com/competitions/ieee-bigdata-cup-2026-ai-emulation-challenge)
+
 ## Competition Result
 
 **7th place in the CarbonGlobe AI Emulation Challenge at IEEE Big Data Cup 2026.**
