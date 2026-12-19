@@ -8,7 +8,7 @@
 
 ## Competition Result
 
-**7th place in the CarbonGlobe AI Emulation Challenge at IEEE Big Data Cup 2026.**
+**Top-8 Winner** (7th out of 288 teams) · Solo entry
 
 [Official final results announcement](https://drive.google.com/file/d/19DBSnxRfPDQcO3ZUI9TVXsejs5o6WPwr/view)
 · [PDF copy](docs/CarbonGlobe_Final_Results_2026.pdf)
