@@ -13,6 +13,8 @@
 [Official final results announcement](https://drive.google.com/file/d/19DBSnxRfPDQcO3ZUI9TVXsejs5o6WPwr/view)
 · [PDF copy](docs/CarbonGlobe_Final_Results_2026.pdf)
 
+![Dongyul Jang — 2026 IEEE Big Data Cup AI Emulation Challenge, Top-8 Winner](docs/IEEE_Big_Data_Cup_2026_Top8_Dongyul_Jang.png)
+
 ## Availability
 
 The reproduction code, trained model checkpoints, preprocessing assets, and supplementary research materials are being prepared for public release.
