@@ -1,0 +1,13 @@
+{
+  "cat_agb.cbm": "1edf58c722c743709a8e9e75a86ef7b869266b3022fc779e57e63a9b0553ec83",
+  "cat_height.cbm": "c814b6afe613af4cc4267e6a9f980fef9828c87b2b02479676379e92592f925a",
+  "co2_feature_mapping.json": "d29345bcb21091582c454d2afb7b702aff5921b572590a6fbbac03eef0850a0f",
+  "control.pt": "ca6a7323f02cf0a02fa798ca0a1575dd306dd344a23d3c065204961994e66a1f",
+  "coordinates.npz": "4eba248f344108a6dea85d9ace49132d05acc4d3a6ad173ff189507508562013",
+  "coordinates.pt": "4f0d99a9846840006e67306fa7841fbe007a0b26854c08c10af2f6eac1bcc026",
+  "dnn_stats.npz": "70c7fcbacbe472b27a184e2cacc632fbadb36250255d4f05aa9ada4a148c1215",
+  "sample_submission.csv": "2895dd1c99a08b1a330342e3c95f2e33afbffa59faadbf0fb380c41251e40436",
+  "split_rows.npz": "16ef910d7d71c3e8b99339d903b534f307afa42b06e8caf5cf9ea7e756121b2a",
+  "tree_stats.npz": "70c7fcbacbe472b27a184e2cacc632fbadb36250255d4f05aa9ada4a148c1215",
+  "dnn_preprocessing.json": "103de29d742107f5a9553e4fd1d19e4341021fca5dca13405181cf49dd7760b2"
+}

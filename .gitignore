@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+/DATA/
+/data_global/
+/runs/
+/NEW_RUN/
+catboost_info/

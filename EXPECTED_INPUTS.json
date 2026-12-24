@@ -1,0 +1,27 @@
+[
+  {
+    "source": "/workspace/carbonglobe-runs/podb-rtx6000-fusion-36h/pretrained_dnn_specialists_20261111/data/x.npy",
+    "sha256": "f8a7dd409c7618987df0b345523cef0c89c1969a334abd812de3f8f398a8df5b",
+    "reason": "Large processed input; regenerate or restore separately"
+  },
+  {
+    "source": "/workspace/carbonglobe-runs/podb-rtx6000-fusion-36h/environment90_twostage_20261111/data/test_x.npy",
+    "sha256": "36bf96670f3921b9da4970592e311d67b3ce511d04451b3a496ea4d91946db99",
+    "reason": "Large processed input; regenerate or restore separately"
+  },
+  {
+    "source": "/workspace/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/train_x.npy",
+    "sha256": "9e3ca2748aa0bc126f5a25f2fadfb0ed4aa47dd75645408c86602d1472e5e437",
+    "reason": "Large processed input; regenerate or restore separately"
+  },
+  {
+    "source": "/workspace/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/validation_x.npy",
+    "sha256": "05fc070f068c01a96f08d9a40cda7abc50adc5fdfb78ee75972ab1bbed18656b",
+    "reason": "Large processed input; regenerate or restore separately"
+  },
+  {
+    "source": "/workspace/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/test_x.npy",
+    "sha256": "efc9b8ec055ea44ae96c0aaa2bc9ad566dd26efc1199430a6d244bb4acd42337",
+    "reason": "Large processed input; regenerate or restore separately"
+  }
+]

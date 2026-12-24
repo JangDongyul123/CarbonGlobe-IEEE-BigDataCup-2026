@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "checked_at_utc": "2026-12-24T07:14:25Z",
+  "mode": "raw-input preprocessing and saved-checkpoint CPU inference",
+  "rows": 185130,
+  "output_file": "004_CatBoost_CUM_ABOVE_YEAR1_Hard2_DNN_50_50.csv",
+  "sha256": "42b44d82c785087e071e10e0fb09625844bfe47294f8bf732399a4a57e077c2a",
+  "exact_reference_sha256": true,
+  "raw_inputs_checked": 18,
+  "rebuilt_model_input_arrays": 5,
+  "all_five_array_hashes_match": true,
+  "archived_model_input_arrays_used": 0,
+  "prediction_csv_inputs": 0,
+  "new_training": false,
+  "raw_inputs_unchanged": true,
+  "assets_unchanged": true,
+  "network_connections": 0,
+  "blocked_attempts": [],
+  "validation_mse": {
+    "height": 0.010240978852008963,
+    "agb": 0.00907505971804796,
+    "combined": 0.009658019285028461
+  },
+  "runtime": {
+    "python": "3.10.21",
+    "numpy": "1.26.4",
+    "torch": "2.6.0+cu124",
+    "catboost": "1.2.10",
+    "device": "cpu",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "scipy": "1.15.3"
+  },
+  "seconds": 120.15964674949646,
+  "byte_for_byte_comparison_with_archived_csv": true,
+  "original_package_files_unchanged": true,
+  "entry_point_execution_ast_matches_original": true,
+  "asset_file_count": 11
+}
