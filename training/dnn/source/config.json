@@ -1,0 +1,43 @@
+{
+  "seed": 20261102,
+  "feature_schema_version": 3,
+  "climate_channels": 13,
+  "stats_site_sample": 1200,
+  "precision_policy": "float32_inputs_native_tree_quantization",
+  "prepared_dtype": "float32",
+  "neural_dtype": "float32",
+  "neural_epochs": 300,
+  "early_stopping_patience": 100,
+  "archive_every_epochs": 50,
+  "batch_levels": [
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    12500
+  ],
+  "epochs_per_batch_level": 10,
+  "initial_micro_batch": 12500,
+  "maximum_micro_batch": 12500,
+  "starting_batch_size": 12500,
+  "predict_batch": 1024,
+  "neural_lr": 0.001,
+  "minimum_lr": 1e-06,
+  "final_nonnegative_clip": true,
+  "height_upper_cap_normalized": null,
+  "max_host_matrix_gib": 16.0,
+  "source_root": "/workspace/carbonglobe",
+  "output_root": "/workspace/carbonglobe-runs/rtx6000ada-fp32-v1",
+  "run_root": "/workspace/carbonglobe-runs/coordinate-ablation-20261105-v1",
+  "training_device": "cuda",
+  "experiment": "original_labels_coordinate_ablation",
+  "pseudo_rows": 0,
+  "models": [
+    "swish",
+    "cnn"
+  ],
+  "parallel_jobs": 4
+}

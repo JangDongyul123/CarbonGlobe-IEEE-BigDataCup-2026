@@ -1,0 +1,54 @@
+swish_coordinates FIT_START
+{
+  "status": "COMPLETE",
+  "kind": "swish",
+  "coordinates": true,
+  "validation_true_mse": {
+    "height": 0.011739439493290779,
+    "agb": 0.009479970673263559,
+    "combined": 0.010609705083277169
+  },
+  "ssp_reference_disagreement_mse": {
+    "height": 0.9896118811995048,
+    "agb": 1.0809361521168157,
+    "combined": 1.0352740166581602
+  },
+  "ssp_reference_is_ground_truth": false,
+  "known_ssp_rows": 179820,
+  "completed_unix": 1793873169.9382963,
+  "weights_sha256": "4f0d99a9846840006e67306fa7841fbe007a0b26854c08c10af2f6eac1bcc026",
+  "network": {
+    "kind": "swish",
+    "climate_channels": 13,
+    "flat_width": 294,
+    "architecture": null,
+    "completed_epochs": 201,
+    "requested_epochs": 300,
+    "early_stopping": {
+      "patience": 100,
+      "best": 0.010609704069793224,
+      "bad_epochs": 100
+    },
+    "early_stopped": true,
+    "best_validation_mse": 0.010609704069793224,
+    "best_validation_epoch": 101,
+    "exported_checkpoint": "best validation MSE",
+    "scheduler_monitor": "val_loss",
+    "device": "cuda",
+    "dropout": 0,
+    "dtype": "float32",
+    "weight_sha256": "4f0d99a9846840006e67306fa7841fbe007a0b26854c08c10af2f6eac1bcc026"
+  },
+  "by_scenario": {
+    "ssp126": {
+      "height": 1.6199319082929053,
+      "agb": 1.503242747013225,
+      "combined": 1.5615873276530652
+    },
+    "ssp585": {
+      "height": 0.35929185410614917,
+      "agb": 0.65862955722039,
+      "combined": 0.5089607056632696
+    }
+  }
+}

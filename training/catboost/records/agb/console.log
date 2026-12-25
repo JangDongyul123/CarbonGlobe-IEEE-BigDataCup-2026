@@ -1,0 +1,24 @@
+Warning: less than 75% GPU memory available for training. Free: 22093.6875 Total: 48510.9375
+0:	learn: 0.5582979	test: 0.5685354	best: 0.5685354 (0)	total: 44.4ms	remaining: 3m 42s
+250:	learn: 0.1248389	test: 0.1360006	best: 0.1360006 (250)	total: 10.5s	remaining: 3m 19s
+500:	learn: 0.1004433	test: 0.1166611	best: 0.1166611 (500)	total: 21.1s	remaining: 3m 9s
+750:	learn: 0.0878240	test: 0.1072657	best: 0.1072657 (750)	total: 31.6s	remaining: 2m 59s
+1000:	learn: 0.0796022	test: 0.1019087	best: 0.1019087 (1000)	total: 42.2s	remaining: 2m 48s
+1250:	learn: 0.0738712	test: 0.0985075	best: 0.0985075 (1250)	total: 52.9s	remaining: 2m 38s
+1500:	learn: 0.0695159	test: 0.0960184	best: 0.0960184 (1500)	total: 1m 3s	remaining: 2m 27s
+1750:	learn: 0.0659515	test: 0.0941038	best: 0.0941038 (1750)	total: 1m 13s	remaining: 2m 16s
+2000:	learn: 0.0629500	test: 0.0926190	best: 0.0926190 (2000)	total: 1m 24s	remaining: 2m 6s
+2250:	learn: 0.0604314	test: 0.0914100	best: 0.0914100 (2250)	total: 1m 34s	remaining: 1m 55s
+2500:	learn: 0.0583384	test: 0.0905353	best: 0.0905353 (2500)	total: 1m 45s	remaining: 1m 45s
+2750:	learn: 0.0564439	test: 0.0897262	best: 0.0897262 (2750)	total: 1m 55s	remaining: 1m 34s
+3000:	learn: 0.0547925	test: 0.0889777	best: 0.0889760 (2999)	total: 2m 6s	remaining: 1m 24s
+3250:	learn: 0.0532927	test: 0.0883340	best: 0.0883340 (3250)	total: 2m 16s	remaining: 1m 13s
+3500:	learn: 0.0519975	test: 0.0877801	best: 0.0877801 (3500)	total: 2m 27s	remaining: 1m 3s
+3750:	learn: 0.0507989	test: 0.0873363	best: 0.0873363 (3750)	total: 2m 37s	remaining: 52.5s
+4000:	learn: 0.0497192	test: 0.0869281	best: 0.0869281 (4000)	total: 2m 48s	remaining: 42s
+4250:	learn: 0.0487301	test: 0.0865587	best: 0.0865587 (4250)	total: 2m 58s	remaining: 31.4s
+4500:	learn: 0.0477768	test: 0.0862019	best: 0.0862019 (4500)	total: 3m 8s	remaining: 20.9s
+4750:	learn: 0.0469269	test: 0.0859611	best: 0.0859611 (4750)	total: 3m 19s	remaining: 10.4s
+4999:	learn: 0.0461379	test: 0.0857131	best: 0.0857127 (4995)	total: 3m 29s	remaining: 0us
+bestTest = 0.08571270283
+bestIteration = 4995

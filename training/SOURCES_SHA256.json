@@ -1,0 +1,188 @@
+[
+  {
+    "path": "training/dnn/source/run.py",
+    "archive_path": "volume/coordinate-ablation-20261105-v1/run.py",
+    "bytes": 14735,
+    "sha256": "d9ebacbfb56cfa9194eb650fdda67fa762ef8feeb1440f67386a1d0eb1b2df88"
+  },
+  {
+    "path": "training/dnn/source/config.json",
+    "archive_path": "volume/coordinate-ablation-20261105-v1/config.json",
+    "bytes": 1122,
+    "sha256": "e137a1cd3cde26446108cda1340ef1e6a81446e67ac849fbcfb55616b56da575"
+  },
+  {
+    "path": "training/dnn/source/vendor/cnn.py",
+    "archive_path": "volume/coordinate-ablation-20261105-v1/vendor/cnn.py",
+    "bytes": 4310,
+    "sha256": "e00fecf4720eb088c3f0bb51558cac516cd13f5101f012b20cabdd2129baa24c"
+  },
+  {
+    "path": "training/dnn/source/vendor/common.py",
+    "archive_path": "volume/coordinate-ablation-20261105-v1/vendor/common.py",
+    "bytes": 9068,
+    "sha256": "6732b76fe8b199a1238a45592e5fa06902d909e639ebe361cd62156f8e41410e"
+  },
+  {
+    "path": "training/dnn/source/vendor/data.py",
+    "archive_path": "volume/coordinate-ablation-20261105-v1/vendor/data.py",
+    "bytes": 14142,
+    "sha256": "a955d7a14d8410323a3e044fec12cd236884c4df50b8f766f188fc3b8b09ef85"
+  },
+  {
+    "path": "training/dnn/source/vendor/models.py",
+    "archive_path": "volume/coordinate-ablation-20261105-v1/vendor/models.py",
+    "bytes": 29212,
+    "sha256": "8c94ee8cd385dbed15b24e39e6a19fe27ea17ebb92d92f84c2b1f9b1bcf12eb9"
+  },
+  {
+    "path": "training/dnn/records/prepared.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/prepared.json",
+    "bytes": 3154,
+    "sha256": "10a43ecae07909c7a2ad23e797dc087d945f2214e82907467725da056691056f"
+  },
+  {
+    "path": "training/dnn/records/swish_coordinates/job.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_coordinates/job.json",
+    "bytes": 285,
+    "sha256": "29b92c9962dd5b72637927c675b8bbd5741a39693006af970bb86efdef9bd2c0"
+  },
+  {
+    "path": "training/dnn/records/swish_coordinates/network.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_coordinates/network.json",
+    "bytes": 582,
+    "sha256": "cfb9fc71f73fadf760a5131e2c7f25bc6716257e87fb6ef41e653289dc45f35e"
+  },
+  {
+    "path": "training/dnn/records/swish_coordinates/result.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_coordinates/result.json",
+    "bytes": 1465,
+    "sha256": "d30c8ebb7b48372e782e7c476ef8e11dc7e5893e5ca159ee5fbb63b446181e5f"
+  },
+  {
+    "path": "training/dnn/records/swish_coordinates/history.jsonl",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_coordinates/history.jsonl",
+    "bytes": 87154,
+    "sha256": "ee72dac1b6deaf444ca299bd9041bcbfa42fbeef7cf4399aa509c55e113d41ab"
+  },
+  {
+    "path": "training/dnn/records/swish_coordinates/console.log",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_coordinates.log",
+    "bytes": 1494,
+    "sha256": "b7c9a5fd5a2abb94cdf8b1d75ef53e45ee7695508a0bd0108a3ef66cdffb70f6"
+  },
+  {
+    "path": "training/dnn/records/swish_control/job.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_control/job.json",
+    "bytes": 285,
+    "sha256": "6d746f4b8718c904f41b650cb2a75c8a94801b8c108037c92e80359b83059c27"
+  },
+  {
+    "path": "training/dnn/records/swish_control/network.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_control/network.json",
+    "bytes": 582,
+    "sha256": "05d51c763a63ae91a732ca0accc16e703aa3daf2f5b3f47679532df795f2d7d6"
+  },
+  {
+    "path": "training/dnn/records/swish_control/result.json",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_control/result.json",
+    "bytes": 1465,
+    "sha256": "f5d0d75923082c86d27fac001c3717ee48d6d516f8eac00cd488f472554da65f"
+  },
+  {
+    "path": "training/dnn/records/swish_control/history.jsonl",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_control/history.jsonl",
+    "bytes": 87102,
+    "sha256": "4f2af0f17807b39088aaeeacd222aa75133d09006d2ad939bf2ce448e34b6b79"
+  },
+  {
+    "path": "training/dnn/records/swish_control/console.log",
+    "archive_path": "volume/carbonglobe-runs/coordinate-ablation-20261105-v1/swish_control.log",
+    "bytes": 1490,
+    "sha256": "be16dab4fca6b9752cae711097c7d54da5621e92fa32a191c15220fe5fdff1d9"
+  },
+  {
+    "path": "training/catboost/source/catboost_co2_replacement.py",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/catboost_co2_replacement.py",
+    "bytes": 14126,
+    "sha256": "ac15497c7cc05f17289e30d909a7418141da677ebf6b985921598abdfafad400"
+  },
+  {
+    "path": "training/catboost/source/run_ablation.py",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/reproduction/run_ablation.py",
+    "bytes": 14184,
+    "sha256": "792509478e108b9c64bd1adaa0c79ead57b847bf78368cfdbfdf904820cd6ce4"
+  },
+  {
+    "path": "training/catboost/records/CONTRACT.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CONTRACT.json",
+    "bytes": 1881,
+    "sha256": "9ba76f8c51e511f82d18d4801815048a830e50ea29c7ffa17ec284cc93b22f9e"
+  },
+  {
+    "path": "training/catboost/records/archived_package_sha256.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/reproduction/SHA256.json",
+    "bytes": 4628,
+    "sha256": "4d01147d829d7ea41087353666c317a2b6c09e2c64e7ee1abe7139711d9f3bff"
+  },
+  {
+    "path": "training/catboost/records/height/parameters.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/height/parameters.json",
+    "bytes": 478,
+    "sha256": "3090acadca38f8b935a1fae6df1e8514a8932c26840e0cf7c7a35e96926dcdef"
+  },
+  {
+    "path": "training/catboost/records/height/result.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/height/result.json",
+    "bytes": 342,
+    "sha256": "395fc46e51ede1cfbccd94efce6762446967a40a7d96f70fe93f13913c005337"
+  },
+  {
+    "path": "training/catboost/records/height/history.jsonl",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/height/history.jsonl",
+    "bytes": 562088,
+    "sha256": "f64cf09974206fe4efabf7b909d59a2ee10505db1fc0cdc7a2af19e8ccae95a7"
+  },
+  {
+    "path": "training/catboost/records/height/training/catboost_training.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/height/training/catboost_training.json",
+    "bytes": 600571,
+    "sha256": "0946ac2163e81cd97ff829683408dfaad8fcce733e0b1200b533b45b5aa982d9"
+  },
+  {
+    "path": "training/catboost/records/height/console.log",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1_height.log",
+    "bytes": 1988,
+    "sha256": "b78ddfd2dca2a89530be3fae85d9361994b6d1d78ccb7884087ac0dd930b30ea"
+  },
+  {
+    "path": "training/catboost/records/agb/parameters.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/agb/parameters.json",
+    "bytes": 475,
+    "sha256": "02427d46c44fe900ed09727d65edc4bb232f70b7eb4fa6575771778b424ae553"
+  },
+  {
+    "path": "training/catboost/records/agb/result.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/agb/result.json",
+    "bytes": 343,
+    "sha256": "1000a414c15b5f858381b602f5a545ba8403a44f4276b934305b80297b45a507"
+  },
+  {
+    "path": "training/catboost/records/agb/history.jsonl",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/agb/history.jsonl",
+    "bytes": 564606,
+    "sha256": "4d7a5e53662bfa93534e71820c940a37246e788470223a11d3ac66ea500ba3ff"
+  },
+  {
+    "path": "training/catboost/records/agb/training/catboost_training.json",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/agb/training/catboost_training.json",
+    "bytes": 605289,
+    "sha256": "5d88b2fb9c0da82237884ca14bdde89a765ccf7e8d69281a49e0b15b471b88ac"
+  },
+  {
+    "path": "training/catboost/records/agb/console.log",
+    "archive_path": "volume/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1_agb.log",
+    "bytes": 2080,
+    "sha256": "a1e23478188470f75f0b1cfcb230d7d605d988551ab0213a01ccc8cd069b7c6c"
+  }
+]

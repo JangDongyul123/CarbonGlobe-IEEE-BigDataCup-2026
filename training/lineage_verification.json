@@ -1,0 +1,129 @@
+{
+  "status": "PASS",
+  "scope": "archived training-record lineage to the four official checkpoints",
+  "source_archive": "My_First_Kaggle_IEEE_BigData_2026_7th_Place",
+  "dnn_source_checks": [
+    {
+      "path": "run.py",
+      "sha256": "d9ebacbfb56cfa9194eb650fdda67fa762ef8feeb1440f67386a1d0eb1b2df88",
+      "matches_training_record": true
+    },
+    {
+      "path": "config.json",
+      "sha256": "e137a1cd3cde26446108cda1340ef1e6a81446e67ac849fbcfb55616b56da575",
+      "matches_training_record": true
+    },
+    {
+      "path": "vendor/cnn.py",
+      "sha256": "e00fecf4720eb088c3f0bb51558cac516cd13f5101f012b20cabdd2129baa24c",
+      "matches_training_record": true
+    },
+    {
+      "path": "vendor/common.py",
+      "sha256": "6732b76fe8b199a1238a45592e5fa06902d909e639ebe361cd62156f8e41410e",
+      "matches_training_record": true
+    },
+    {
+      "path": "vendor/data.py",
+      "sha256": "a955d7a14d8410323a3e044fec12cd236884c4df50b8f766f188fc3b8b09ef85",
+      "matches_training_record": true
+    },
+    {
+      "path": "vendor/models.py",
+      "sha256": "8c94ee8cd385dbed15b24e39e6a19fe27ea17ebb92d92f84c2b1f9b1bcf12eb9",
+      "matches_training_record": true
+    }
+  ],
+  "dnn": [
+    {
+      "arm": "swish_coordinates",
+      "asset": "assets/coordinates.pt",
+      "sha256": "4f0d99a9846840006e67306fa7841fbe007a0b26854c08c10af2f6eac1bcc026",
+      "training_best_checkpoint_matches_asset": true,
+      "exported_weights_match_asset": true,
+      "recorded_weight_hashes_match": true,
+      "history_rows": 201,
+      "completed_epochs": 201,
+      "selected_epoch": 101,
+      "best_validation_mse_in_training_log": 0.010609704069793224,
+      "strict_original_architecture_load": true,
+      "parameters": 116802,
+      "seed": 20261102,
+      "initial_parameter_hash_reproduced_on_cpu": false,
+      "last_checkpoint_metadata_matches_history": true,
+      "optimizer_and_scheduler_retained_in_archive": true,
+      "last_epoch_weights_differ_from_selected_weights": true
+    },
+    {
+      "arm": "swish_control",
+      "asset": "assets/control.pt",
+      "sha256": "ca6a7323f02cf0a02fa798ca0a1575dd306dd344a23d3c065204961994e66a1f",
+      "training_best_checkpoint_matches_asset": true,
+      "exported_weights_match_asset": true,
+      "recorded_weight_hashes_match": true,
+      "history_rows": 201,
+      "completed_epochs": 201,
+      "selected_epoch": 101,
+      "best_validation_mse_in_training_log": 0.010712474584579468,
+      "strict_original_architecture_load": true,
+      "parameters": 116802,
+      "seed": 20261102,
+      "initial_parameter_hash_reproduced_on_cpu": false,
+      "last_checkpoint_metadata_matches_history": true,
+      "optimizer_and_scheduler_retained_in_archive": true,
+      "last_epoch_weights_differ_from_selected_weights": true
+    }
+  ],
+  "catboost": [
+    {
+      "stage": "height",
+      "asset": "assets/cat_height.cbm",
+      "sha256": "c814b6afe613af4cc4267e6a9f980fef9828c87b2b02479676379e92592f925a",
+      "training_best_checkpoint_matches_asset": true,
+      "recorded_weight_hash_matches": true,
+      "history_rows": 5000,
+      "native_log_rows": 5000,
+      "trained_iterations": 5000,
+      "selected_trees": 5000,
+      "features": 293,
+      "loss_function": "RMSE",
+      "best_validation_residual_mse": 0.01136475661187146,
+      "archived_source_parameters_match_record": true,
+      "stored_model_parameters_match_record": true
+    },
+    {
+      "stage": "agb",
+      "asset": "assets/cat_agb.cbm",
+      "sha256": "1edf58c722c743709a8e9e75a86ef7b869266b3022fc779e57e63a9b0553ec83",
+      "training_best_checkpoint_matches_asset": true,
+      "recorded_weight_hash_matches": true,
+      "history_rows": 5000,
+      "native_log_rows": 5000,
+      "trained_iterations": 5000,
+      "selected_trees": 4996,
+      "features": 294,
+      "loss_function": "RMSE",
+      "best_validation_residual_mse": 0.007346667426375553,
+      "archived_source_parameters_match_record": true,
+      "stored_model_parameters_match_record": true
+    }
+  ],
+  "historical_split_arrays_match_public_assets": true,
+  "historical_scalers_match_public_assets": true,
+  "historical_coordinates_match_public_assets": true,
+  "catboost_feature_dependency_hash_matches_contract": true,
+  "catboost_trainer_sha256": "ac15497c7cc05f17289e30d909a7418141da677ebf6b985921598abdfafad400",
+  "catboost_trainer_matches_archived_package_manifest": true,
+  "catboost_contract_source_hash_refers_to": "run_ablation.py feature dependency",
+  "historical_official_csv_record_matches": true,
+  "new_training_performed": false,
+  "identical_retraining_claim": false,
+  "verification_runtime": {
+    "python": "3.10.21",
+    "numpy": "1.26.4",
+    "torch": "2.6.0+cu124",
+    "catboost": "1.2.10",
+    "device": "cpu",
+    "platform": "Windows"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "iterations": 5000,
+  "depth": 8,
+  "learning_rate": 0.05,
+  "loss_function": "RMSE",
+  "task_type": "GPU",
+  "devices": "0",
+  "gpu_ram_part": 0.2,
+  "thread_count": 2,
+  "random_seed": 20261105,
+  "use_best_model": false,
+  "allow_writing_files": true,
+  "train_dir": "/workspace/carbonglobe-runs/podb-rtx6000-fusion-36h/catboost_co2_replacement_20261112/CUM_ABOVE_YEAR1/height/training",
+  "save_snapshot": true,
+  "snapshot_file": "snapshot",
+  "snapshot_interval": 60
+}

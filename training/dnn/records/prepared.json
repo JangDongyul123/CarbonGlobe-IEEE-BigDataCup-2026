@@ -1,0 +1,55 @@
+{
+  "status": "PREPARED",
+  "created_unix": 1793872126.2859874,
+  "train_sites": 48736,
+  "validation_sites": 5416,
+  "train_rows": 731040,
+  "validation_rows": 81240,
+  "known_ssp_sites_per_scenario": 5994,
+  "known_ssp_rows": 179820,
+  "unresolved_ssp_rows_excluded": 5310,
+  "pseudo_training_rows": 0,
+  "reference_role": "comparison_only_after_original_validation_checkpoint_selection",
+  "reference_public_score": "0.059 user-reported, not reverified on Kaggle",
+  "reference_sha256": "78a776de7982c1a2676666becc2d798b7c4512654a0be528f8008b7eb3b4d8d7",
+  "split_sha256": "44e1dfe2d58d18b071256bbcfd1cd10b23c519cabc7ea2e6adb95c5e0431814c",
+  "code_sha256": {
+    "run.py": "d9ebacbfb56cfa9194eb650fdda67fa762ef8feeb1440f67386a1d0eb1b2df88",
+    "config.json": "e137a1cd3cde26446108cda1340ef1e6a81446e67ac849fbcfb55616b56da575",
+    "vendor/cnn.py": "e00fecf4720eb088c3f0bb51558cac516cd13f5101f012b20cabdd2129baa24c",
+    "vendor/common.py": "6732b76fe8b199a1238a45592e5fa06902d909e639ebe361cd62156f8e41410e",
+    "vendor/data.py": "a955d7a14d8410323a3e044fec12cd236884c4df50b8f766f188fc3b8b09ef85",
+    "vendor/models.py": "8c94ee8cd385dbed15b24e39e6a19fe27ea17ebb92d92f84c2b1f9b1bcf12eb9"
+  },
+  "stats_sha256": "70c7fcbacbe472b27a184e2cacc632fbadb36250255d4f05aa9ada4a148c1215",
+  "coordinate_sha256": "4eba248f344108a6dea85d9ace49132d05acc4d3a6ad173ff189507508562013",
+  "rows_sha256": "c4b6a7b67d041c29e43faa66b0f02e58c87b033078ae9a3e047fc7eeb53b5fb8",
+  "cache_sha256": {
+    "test_climate.npy": "47f7a5c18d654a0f96a92045a2eed9d83149cab58053d287920d7ac7cac58a83",
+    "test_context.npy": "cc258e608a585d7731c3f23ff3e225bda13ea73ea120f0729b115a630f9e023b",
+    "test_groups.npy": "d353c86f42dca80b4abe3142dcb9e77c3860d021513f0114a247309df7ac949a",
+    "test_initial.npy": "24be7492bd67fcd211eacb227d3a7c79ea5e2315d89c8c76a2629ac4e492dfdb",
+    "test_summary.npy": "5ba06bd24d0e04493c1acf8e628f17adb870126d3ab6ee04428beadefc49913d",
+    "train_climate.npy": "2a15d5fecc2d15939b01da321a643dc1c11eb5798365250227523df9252226d9",
+    "train_context.npy": "5c01daafd69360f37bfed3ca7b3a270fcc7928d4251e105195429a7958bebee9",
+    "train_groups.npy": "602ec23de9d23a3364cc0e26fe3dda29b8b6bbda4ee18d494071a987bb54fb9f",
+    "train_initial.npy": "d5df188efe66564a56162c91cf2f772c17800a8b08ece55ba44f9544a3d78654",
+    "train_summary.npy": "23c905bbf8763de3cc26c5fd1abf2455d5fbb7211429f74b4fd7a6284f4afd4f",
+    "train_target.npy": "3840e6c5c30c7ab588c92667e9de9139ebc85ae30e8bb821a49ab77b9889fb05"
+  },
+  "input_sha256": {
+    "mask2d.npy": "2ddb56298c368aba5f8387ae9138d4a5afb0c0223c854beedd0d76e13f3d92c4",
+    "ssp_coordinate_evidence.csv": "5a93143ab50ea8def75c10ba36f57bf8f64d249d28878ee852ddf8f9f960041d",
+    "fingerprint_manifest.json": "e7c233dc1e03026eaa91bc0f29fa38c5b9a7352f136fb21e4d95eb3639a8f50d"
+  },
+  "coordinate_encoding": [
+    "latitude / 90",
+    "longitude / 180"
+  ],
+  "control_encoding": [
+    0,
+    0
+  ],
+  "initialization": "Same seed and same parameter shapes within each architecture pair",
+  "data_transform": "Existing 13-channel climate summaries and article_empirical_v1 SSP initial-state transform shared by both arms"
+}

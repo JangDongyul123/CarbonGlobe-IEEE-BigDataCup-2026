@@ -19,7 +19,7 @@
 
 The official submission can be reproduced from the code, four checkpoints, and preprocessing assets in this repository. The model is a fixed 50:50 average of a two-stage CatBoost cascade and a joint-output Swish DNN.
 
-This release covers preprocessing and inference from saved checkpoints. It does not include retraining scripts or the original competition datasets.
+This release includes the tested preprocessing and checkpoint-inference pipeline, together with [original training sources, configurations, and logs](training/README.md) checked against the selected checkpoints. The historical training scripts retain their original Linux paths and experiment dependencies. Original competition datasets are not redistributed.
 
 ## Setup
 
@@ -109,6 +109,16 @@ The historical development errors on the preserved 5,416-site / 81,240-record pa
 | `RAW_INPUTS_SHA256.json` | Original competition-input file sizes and hashes |
 
 The DNN retains the submitted mixed CO₂/disturbance summaries and Hard2 inference bounds. The checkpoints and preprocessing assets are unchanged. Historical workspace paths in `EXPECTED_INPUTS.json` identify archived arrays; they do not need to exist on your machine.
+
+## Training history
+
+The two DNN routes each logged 201 epochs and selected epoch 101. CatBoost trained for 5,000 iterations per target and retained 5,000 Height trees and 4,996 AGB trees. The archived selected checkpoints match the four released assets byte for byte.
+
+See [training/README.md](training/README.md) for the source and log files, verification results, and limits of the training audit. To check the published records:
+
+```bash
+python training/verify_lineage.py
+```
 
 ## Disclaimer
 

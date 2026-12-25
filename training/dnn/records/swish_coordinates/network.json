@@ -1,0 +1,22 @@
+{
+  "kind": "swish",
+  "climate_channels": 13,
+  "flat_width": 294,
+  "architecture": null,
+  "completed_epochs": 201,
+  "requested_epochs": 300,
+  "early_stopping": {
+    "patience": 100,
+    "best": 0.010609704069793224,
+    "bad_epochs": 100
+  },
+  "early_stopped": true,
+  "best_validation_mse": 0.010609704069793224,
+  "best_validation_epoch": 101,
+  "exported_checkpoint": "best validation MSE",
+  "scheduler_monitor": "val_loss",
+  "device": "cuda",
+  "dropout": 0,
+  "dtype": "float32",
+  "weight_sha256": "4f0d99a9846840006e67306fa7841fbe007a0b26854c08c10af2f6eac1bcc026"
+}

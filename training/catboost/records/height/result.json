@@ -1,0 +1,9 @@
+{
+  "status": "ROUND_5000_COMPLETE",
+  "actual_rounds": 5000,
+  "best_round": 5000,
+  "best_validation_residual_mse": 0.01136475661187146,
+  "seconds": 219.91005965392105,
+  "best_sha256": "c814b6afe613af4cc4267e6a9f980fef9828c87b2b02479676379e92592f925a",
+  "last_sha256": "c814b6afe613af4cc4267e6a9f980fef9828c87b2b02479676379e92592f925a"
+}

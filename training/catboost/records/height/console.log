@@ -1,0 +1,23 @@
+0:	learn: 0.4620117	test: 0.4672549	best: 0.4672549 (0)	total: 162ms	remaining: 13m 28s
+250:	learn: 0.1438521	test: 0.1477054	best: 0.1477054 (250)	total: 10.6s	remaining: 3m 20s
+500:	learn: 0.1240341	test: 0.1324606	best: 0.1324606 (500)	total: 21.1s	remaining: 3m 9s
+750:	learn: 0.1142162	test: 0.1256502	best: 0.1256502 (750)	total: 31.7s	remaining: 2m 59s
+1000:	learn: 0.1077858	test: 0.1215917	best: 0.1215917 (1000)	total: 42.3s	remaining: 2m 48s
+1250:	learn: 0.1027054	test: 0.1187801	best: 0.1187801 (1250)	total: 52.9s	remaining: 2m 38s
+1500:	learn: 0.0988547	test: 0.1165846	best: 0.1165846 (1500)	total: 1m 3s	remaining: 2m 27s
+1750:	learn: 0.0956373	test: 0.1148439	best: 0.1148439 (1750)	total: 1m 13s	remaining: 2m 17s
+2000:	learn: 0.0929828	test: 0.1135104	best: 0.1135104 (2000)	total: 1m 24s	remaining: 2m 6s
+2250:	learn: 0.0906443	test: 0.1125144	best: 0.1125144 (2250)	total: 1m 35s	remaining: 1m 56s
+2500:	learn: 0.0885841	test: 0.1116136	best: 0.1116136 (2500)	total: 1m 45s	remaining: 1m 45s
+2750:	learn: 0.0867387	test: 0.1107826	best: 0.1107826 (2750)	total: 1m 56s	remaining: 1m 34s
+3000:	learn: 0.0850240	test: 0.1100805	best: 0.1100800 (2999)	total: 2m 6s	remaining: 1m 24s
+3250:	learn: 0.0834645	test: 0.1094561	best: 0.1094561 (3250)	total: 2m 17s	remaining: 1m 13s
+3500:	learn: 0.0821123	test: 0.1088753	best: 0.1088753 (3500)	total: 2m 27s	remaining: 1m 3s
+3750:	learn: 0.0808649	test: 0.1083612	best: 0.1083612 (3750)	total: 2m 38s	remaining: 52.8s
+4000:	learn: 0.0796700	test: 0.1079315	best: 0.1079315 (4000)	total: 2m 49s	remaining: 42.2s
+4250:	learn: 0.0784852	test: 0.1075477	best: 0.1075477 (4250)	total: 2m 59s	remaining: 31.6s
+4500:	learn: 0.0773874	test: 0.1071597	best: 0.1071597 (4500)	total: 3m 9s	remaining: 21.1s
+4750:	learn: 0.0763699	test: 0.1068615	best: 0.1068615 (4750)	total: 3m 20s	remaining: 10.5s
+4999:	learn: 0.0754339	test: 0.1066056	best: 0.1066056 (4999)	total: 3m 30s	remaining: 0us
+bestTest = 0.1066056125
+bestIteration = 4999

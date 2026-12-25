@@ -1,0 +1,11 @@
+{
+  "pid": 749,
+  "kind": "swish",
+  "coordinates": false,
+  "seed": 20261102,
+  "initial_parameter_sha256": "babd45d5cc00a6153772402fdd85ce6561e28fdfb607bd604b4124272d3234ce",
+  "parameters": 116802,
+  "training_rows": 731040,
+  "pseudo_rows": 0,
+  "started_unix": 1793872220.823527
+}

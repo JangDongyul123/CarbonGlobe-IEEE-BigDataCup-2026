@@ -1,0 +1,42 @@
+{
+  "rounds_per_stage": 5000,
+  "early_stopping": false,
+  "arms": [
+    "CUM_ABOVE_YEAR1",
+    "MEAN_LAST_3Y"
+  ],
+  "features": 293,
+  "agb_features": 294,
+  "train_sites": 48736,
+  "validation_sites": 5416,
+  "train_rows": 731040,
+  "validation_rows": 81240,
+  "pseudo_rows": 0,
+  "source_code_sha256": "792509478e108b9c64bd1adaa0c79ead57b847bf78368cfdbfdf904820cd6ce4",
+  "scaler_sha256": "70c7fcbacbe472b27a184e2cacc632fbadb36250255d4f05aa9ada4a148c1215",
+  "rows_sha256": "c4b6a7b67d041c29e43faa66b0f02e58c87b033078ae9a3e047fc7eeb53b5fb8",
+  "co2_features_sha256": "a2d45e3f7868f0546d591c0da4126c682e034179cf2d298282cf32dff2fee0b4",
+  "source_csv_replay": [
+    {
+      "file": "004_Tree_CUM_ABOVE_YEAR1_Hard2_DNN_50_50.csv",
+      "sha256": "72945959313f499feb25ce54342cc1744ff8352b16d89dc53d85848baef3774e",
+      "replay_max_abs": 0.0
+    },
+    {
+      "file": "004_Tree_CUM_ABOVE_YEAR1_Regional2Stage_50_50.csv",
+      "sha256": "6b921cc848fd6287213a2f1c65a18dbd8a41eefe1eeed11ed6b0ffd10c798a79",
+      "replay_max_abs": 0.0
+    },
+    {
+      "file": "004_Tree_MEAN_LAST_3Y_Hard2_DNN_50_50.csv",
+      "sha256": "f87b124dd613b7ca47efeccb92df7d91baefa401b991056b59c32d65ded01e32",
+      "replay_max_abs": 0.0
+    }
+  ],
+  "preserved": "Same non-CO2 features, original scaler, separated dst, exact CO2 single-feature definition, same original split, same frozen DNN half, 50:50 blending.",
+  "selection": "Best validation residual RMSE; AGB validation uses true Height to match original LightGBM selection. Final inference/evaluation uses own Height cascade.",
+  "training": "Original Train90 only. Holdout used for checkpoint selection, development validation not independent test.",
+  "budget": "At most 18000 seconds simultaneous pair wall time; interrupted training retains GPU snapshot and is NOT marked complete.",
+  "auto_submit": false,
+  "auto_pod_stop": false
+}
